@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+/* PURO TECH THEME */
+
+body {
+  background: var(--bg-panel);
+  color: var(--text-main);
+}
+
+/* Reusable scoped scrollbar utility for scrollable panels only */
+.puro-scroll {
+  scrollbar-width: thin; /* Firefox */
+  scrollbar-color: color-mix(in srgb, var(--red-main) 65%, #2a0a0c) #0b0b0b; /* Firefox */
+}
+
+.puro-scroll::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+.puro-scroll::-webkit-scrollbar-track {
+  background: #0b0b0b;
+  border-radius: 999px;
+}
+
+.puro-scroll::-webkit-scrollbar-thumb {
+  background: color-mix(in srgb, var(--red-main) 62%, #1b0708);
+  border-radius: 999px;
+  border: 1px solid #0b0b0b;
+  transition: background-color 180ms ease;
+}
+
+.puro-scroll::-webkit-scrollbar-thumb:hover {
+  background: color-mix(in srgb, var(--red-main) 82%, #2b090b);
+}

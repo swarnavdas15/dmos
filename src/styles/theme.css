@@ -1,0 +1,33 @@
+/* src/styles/theme.css */
+
+:root {
+  /* Core Colors */
+  --bg-main: #000000;
+  --bg-panel: #0d0d0d;
+  --bg-card: #141414;
+
+  /* Layered Backgrounds for Premium Depth */
+  --bg-layer-1: linear-gradient(135deg, #000000 0%, #0a0a0a 100%);
+  --bg-layer-2: linear-gradient(135deg, #0d0d0d 0%, #1a1a1a 100%);
+  --bg-layer-3: linear-gradient(135deg, #141414 0%, #1f1f1f 100%);
+
+  /* Glassmorphism */
+  --glass-bg: rgba(20, 20, 20, 0.8);
+  --glass-border: rgba(255, 255, 255, 0.1);
+  --glass-shadow: 0 8px 32px rgba(0, 0, 0, 0.37);
+
+  --red-main: #e50914;
+  --red-soft: #ff2a2a;
+
+  /* Text */
+  --text-main: #ffffff;
+  --text-muted: #9ca3af;
+
+  /* Borders */
+  --border-subtle: #1f1f1f;
+
+  /* Status */
+  --status-hot: #e50914;
+  --status-warm: #f59e0b;
+  --status-neutral: #6b7280;
+}
